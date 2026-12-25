@@ -1,0 +1,9 @@
+.cache/
+dist/
+config/upstreams.yaml
+config/sanitize.json
+local_docs/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store

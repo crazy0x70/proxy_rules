@@ -1,0 +1,2053 @@
+{
+  "categories": {
+    "AI": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 52,
+        "exact_removed": 817,
+        "final_count": 1253,
+        "raw_count": 2122
+      },
+      "merged_count": 1246,
+      "priority": 8,
+      "rendered": {
+        "loon": 1245,
+        "mihomo_classical": 1233,
+        "mihomo_domain": 319,
+        "mihomo_ip": 861,
+        "quantumultx": 1215,
+        "skipped": {
+          "loon": {
+            "DOMAIN-REGEX": 1
+          },
+          "mihomo_classical": {
+            "USER-AGENT": 13
+          },
+          "quantumultx": {
+            "DOMAIN-REGEX": 1,
+            "PROCESS-NAME": 30
+          }
+        }
+      },
+      "rule_types": {
+        "DOMAIN": 57,
+        "DOMAIN-KEYWORD": 19,
+        "DOMAIN-REGEX": 1,
+        "DOMAIN-SUFFIX": 262,
+        "IP-ASN": 3,
+        "IP-CIDR": 859,
+        "IP-CIDR6": 2,
+        "PROCESS-NAME": 30,
+        "USER-AGENT": 13
+      }
+    },
+    "Advertising": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 1178,
+        "exact_removed": 108950,
+        "final_count": 538585,
+        "raw_count": 648713
+      },
+      "merged_count": 538095,
+      "priority": 2,
+      "rendered": {
+        "loon": 538095,
+        "mihomo_classical": 538095,
+        "mihomo_domain": 537095,
+        "mihomo_ip": 813,
+        "quantumultx": 538095,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 1051,
+        "DOMAIN-KEYWORD": 157,
+        "DOMAIN-SUFFIX": 536044,
+        "DOMAIN-WILDCARD": 15,
+        "IP-ASN": 15,
+        "IP-CIDR": 807,
+        "IP-CIDR6": 6
+      }
+    },
+    "Apple": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 268,
+        "exact_removed": 1128,
+        "final_count": 1476,
+        "raw_count": 2872
+      },
+      "merged_count": 1366,
+      "priority": 20,
+      "rendered": {
+        "loon": 1366,
+        "mihomo_classical": 1366,
+        "mihomo_domain": 1323,
+        "mihomo_ip": 9,
+        "quantumultx": 1358,
+        "skipped": {
+          "quantumultx": {
+            "PROCESS-NAME": 8
+          }
+        }
+      },
+      "rule_types": {
+        "DOMAIN-KEYWORD": 26,
+        "DOMAIN-SUFFIX": 1323,
+        "IP-CIDR": 9,
+        "PROCESS-NAME": 8
+      }
+    },
+    "AppleCN": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 183,
+        "exact_removed": 9,
+        "final_count": 163,
+        "raw_count": 355
+      },
+      "merged_count": 158,
+      "priority": 4,
+      "rendered": {
+        "loon": 158,
+        "mihomo_classical": 158,
+        "mihomo_domain": 158,
+        "mihomo_ip": 0,
+        "quantumultx": 158,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 154
+      }
+    },
+    "China": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 689,
+        "domain_subsumed": 725,
+        "exact_removed": 115726,
+        "final_count": 118196,
+        "raw_count": 235336
+      },
+      "merged_count": 115310,
+      "priority": 25,
+      "rendered": {
+        "loon": 115310,
+        "mihomo_classical": 115310,
+        "mihomo_domain": 109788,
+        "mihomo_ip": 5389,
+        "quantumultx": 115310,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 1,
+        "DOMAIN-KEYWORD": 133,
+        "DOMAIN-SUFFIX": 109787,
+        "IP-CIDR": 4099,
+        "IP-CIDR6": 1290
+      }
+    },
+    "Dev": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 28,
+        "exact_removed": 568,
+        "final_count": 715,
+        "raw_count": 1311
+      },
+      "merged_count": 560,
+      "priority": 11,
+      "rendered": {
+        "loon": 560,
+        "mihomo_classical": 560,
+        "mihomo_domain": 553,
+        "mihomo_ip": 0,
+        "quantumultx": 560,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 12,
+        "DOMAIN-KEYWORD": 7,
+        "DOMAIN-SUFFIX": 541
+      }
+    },
+    "Direct": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 595,
+        "exact_removed": 759,
+        "final_count": 9834,
+        "raw_count": 11188
+      },
+      "merged_count": 9455,
+      "priority": 6,
+      "rendered": {
+        "loon": 9455,
+        "mihomo_classical": 9455,
+        "mihomo_domain": 9154,
+        "mihomo_ip": 239,
+        "quantumultx": 9417,
+        "skipped": {
+          "quantumultx": {
+            "DST-PORT": 1,
+            "PROCESS-NAME": 36,
+            "SRC-PORT": 1
+          }
+        }
+      },
+      "rule_types": {
+        "DOMAIN": 5665,
+        "DOMAIN-KEYWORD": 23,
+        "DOMAIN-SUFFIX": 3489,
+        "DOMAIN-WILDCARD": 1,
+        "DST-PORT": 1,
+        "IP-CIDR": 145,
+        "IP-CIDR6": 94,
+        "PROCESS-NAME": 36,
+        "SRC-PORT": 1
+      }
+    },
+    "Disney": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 0,
+        "exact_removed": 162,
+        "final_count": 226,
+        "raw_count": 388
+      },
+      "merged_count": 217,
+      "priority": 14,
+      "rendered": {
+        "loon": 217,
+        "mihomo_classical": 217,
+        "mihomo_domain": 213,
+        "mihomo_ip": 0,
+        "quantumultx": 217,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN-KEYWORD": 4,
+        "DOMAIN-SUFFIX": 213
+      }
+    },
+    "EncryptedDNS": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 85,
+        "domain_subsumed": 0,
+        "exact_removed": 0,
+        "final_count": 5276,
+        "raw_count": 5361
+      },
+      "merged_count": 5194,
+      "priority": 3,
+      "rendered": {
+        "loon": 5194,
+        "mihomo_classical": 5194,
+        "mihomo_domain": 3573,
+        "mihomo_ip": 1621,
+        "quantumultx": 5194,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 14,
+        "DOMAIN-SUFFIX": 3559,
+        "IP-CIDR": 1382,
+        "IP-CIDR6": 239
+      }
+    },
+    "Finance": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 35,
+        "exact_removed": 617,
+        "final_count": 1812,
+        "raw_count": 2464
+      },
+      "merged_count": 1758,
+      "priority": 23,
+      "rendered": {
+        "loon": 1758,
+        "mihomo_classical": 1758,
+        "mihomo_domain": 1743,
+        "mihomo_ip": 0,
+        "quantumultx": 1758,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 6,
+        "DOMAIN-KEYWORD": 15,
+        "DOMAIN-SUFFIX": 1737
+      }
+    },
+    "Games": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 6,
+        "exact_removed": 1047,
+        "final_count": 1223,
+        "raw_count": 2276
+      },
+      "merged_count": 318,
+      "priority": 22,
+      "rendered": {
+        "loon": 318,
+        "mihomo_classical": 318,
+        "mihomo_domain": 306,
+        "mihomo_ip": 0,
+        "quantumultx": 318,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 2,
+        "DOMAIN-KEYWORD": 12,
+        "DOMAIN-SUFFIX": 304
+      }
+    },
+    "GitHub": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 4,
+        "exact_removed": 26,
+        "final_count": 61,
+        "raw_count": 91
+      },
+      "merged_count": 26,
+      "priority": 10,
+      "rendered": {
+        "loon": 26,
+        "mihomo_classical": 26,
+        "mihomo_domain": 25,
+        "mihomo_ip": 0,
+        "quantumultx": 26,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 1,
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 24
+      }
+    },
+    "Google": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 222,
+        "domain_subsumed": 117,
+        "exact_removed": 6960,
+        "final_count": 7440,
+        "raw_count": 14739
+      },
+      "merged_count": 7160,
+      "priority": 19,
+      "rendered": {
+        "loon": 7160,
+        "mihomo_classical": 7160,
+        "mihomo_domain": 576,
+        "mihomo_ip": 6579,
+        "quantumultx": 7160,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 2,
+        "DOMAIN-KEYWORD": 5,
+        "DOMAIN-SUFFIX": 574,
+        "IP-CIDR": 3037,
+        "IP-CIDR6": 3542
+      }
+    },
+    "GoogleCN": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 0,
+        "exact_removed": 0,
+        "final_count": 112,
+        "raw_count": 112
+      },
+      "merged_count": 64,
+      "priority": 5,
+      "rendered": {
+        "loon": 64,
+        "mihomo_classical": 64,
+        "mihomo_domain": 64,
+        "mihomo_ip": 0,
+        "quantumultx": 64,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 64
+      }
+    },
+    "Microsoft": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 117,
+        "exact_removed": 614,
+        "final_count": 676,
+        "raw_count": 1407
+      },
+      "merged_count": 503,
+      "priority": 21,
+      "rendered": {
+        "loon": 503,
+        "mihomo_classical": 503,
+        "mihomo_domain": 493,
+        "mihomo_ip": 0,
+        "quantumultx": 503,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN-KEYWORD": 10,
+        "DOMAIN-SUFFIX": 493
+      }
+    },
+    "Netflix": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 0,
+        "exact_removed": 142,
+        "final_count": 147,
+        "raw_count": 289
+      },
+      "merged_count": 146,
+      "priority": 13,
+      "rendered": {
+        "loon": 146,
+        "mihomo_classical": 146,
+        "mihomo_domain": 23,
+        "mihomo_ip": 122,
+        "quantumultx": 146,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 23,
+        "IP-CIDR": 36,
+        "IP-CIDR6": 86
+      }
+    },
+    "Private": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 6,
+        "domain_subsumed": 14,
+        "exact_removed": 221,
+        "final_count": 247,
+        "raw_count": 488
+      },
+      "merged_count": 247,
+      "priority": 1,
+      "rendered": {
+        "loon": 247,
+        "mihomo_classical": 247,
+        "mihomo_domain": 212,
+        "mihomo_ip": 29,
+        "quantumultx": 247,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 14,
+        "DOMAIN-KEYWORD": 6,
+        "DOMAIN-SUFFIX": 198,
+        "IP-CIDR": 17,
+        "IP-CIDR6": 12
+      }
+    },
+    "Proxy": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 5,
+        "domain_subsumed": 6061,
+        "exact_removed": 36899,
+        "final_count": 23636,
+        "raw_count": 66601
+      },
+      "merged_count": 16695,
+      "priority": 24,
+      "rendered": {
+        "loon": 16695,
+        "mihomo_classical": 16695,
+        "mihomo_domain": 15474,
+        "mihomo_ip": 919,
+        "quantumultx": 16695,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 41,
+        "DOMAIN-KEYWORD": 302,
+        "DOMAIN-SUFFIX": 15433,
+        "IP-CIDR": 839,
+        "IP-CIDR6": 80
+      }
+    },
+    "SocialMedia": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 4,
+        "domain_subsumed": 19,
+        "exact_removed": 1254,
+        "final_count": 931,
+        "raw_count": 2208
+      },
+      "merged_count": 877,
+      "priority": 18,
+      "rendered": {
+        "loon": 877,
+        "mihomo_classical": 877,
+        "mihomo_domain": 713,
+        "mihomo_ip": 160,
+        "quantumultx": 877,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 3,
+        "DOMAIN-KEYWORD": 4,
+        "DOMAIN-SUFFIX": 710,
+        "IP-CIDR": 113,
+        "IP-CIDR6": 47
+      }
+    },
+    "Speedtest": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 320,
+        "exact_removed": 31,
+        "final_count": 4189,
+        "raw_count": 4540
+      },
+      "merged_count": 4177,
+      "priority": 7,
+      "rendered": {
+        "loon": 4177,
+        "mihomo_classical": 4177,
+        "mihomo_domain": 4174,
+        "mihomo_ip": 0,
+        "quantumultx": 4177,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 3186,
+        "DOMAIN-KEYWORD": 3,
+        "DOMAIN-SUFFIX": 988
+      }
+    },
+    "Spotify": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 3,
+        "exact_removed": 14,
+        "final_count": 26,
+        "raw_count": 43
+      },
+      "merged_count": 21,
+      "priority": 15,
+      "rendered": {
+        "loon": 21,
+        "mihomo_classical": 21,
+        "mihomo_domain": 20,
+        "mihomo_ip": 0,
+        "quantumultx": 21,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 2,
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 18
+      }
+    },
+    "Streaming": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 112,
+        "exact_removed": 685,
+        "final_count": 2521,
+        "raw_count": 3318
+      },
+      "merged_count": 1761,
+      "priority": 17,
+      "rendered": {
+        "loon": 1761,
+        "mihomo_classical": 1761,
+        "mihomo_domain": 1691,
+        "mihomo_ip": 31,
+        "quantumultx": 1747,
+        "skipped": {
+          "quantumultx": {
+            "PROCESS-NAME": 14
+          }
+        }
+      },
+      "rule_types": {
+        "DOMAIN": 105,
+        "DOMAIN-KEYWORD": 25,
+        "DOMAIN-SUFFIX": 1586,
+        "IP-CIDR": 29,
+        "IP-CIDR6": 2,
+        "PROCESS-NAME": 14
+      }
+    },
+    "Telegram": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 14,
+        "domain_subsumed": 1,
+        "exact_removed": 61,
+        "final_count": 59,
+        "raw_count": 135
+      },
+      "merged_count": 57,
+      "priority": 9,
+      "rendered": {
+        "loon": 57,
+        "mihomo_classical": 57,
+        "mihomo_domain": 36,
+        "mihomo_ip": 14,
+        "quantumultx": 57,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN": 1,
+        "DOMAIN-KEYWORD": 2,
+        "DOMAIN-SUFFIX": 35,
+        "IP-ASN": 5,
+        "IP-CIDR": 10,
+        "IP-CIDR6": 4
+      }
+    },
+    "TikTok": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 1,
+        "exact_removed": 29,
+        "final_count": 40,
+        "raw_count": 70
+      },
+      "merged_count": 28,
+      "priority": 16,
+      "rendered": {
+        "loon": 28,
+        "mihomo_classical": 28,
+        "mihomo_domain": 27,
+        "mihomo_ip": 0,
+        "quantumultx": 28,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 27
+      }
+    },
+    "YouTube": {
+      "intra_dedup": {
+        "cidr_collapsed_delta": 0,
+        "domain_subsumed": 1,
+        "exact_removed": 20,
+        "final_count": 180,
+        "raw_count": 201
+      },
+      "merged_count": 174,
+      "priority": 12,
+      "rendered": {
+        "loon": 174,
+        "mihomo_classical": 174,
+        "mihomo_domain": 172,
+        "mihomo_ip": 0,
+        "quantumultx": 174,
+        "skipped": {}
+      },
+      "rule_types": {
+        "DOMAIN-KEYWORD": 2,
+        "DOMAIN-SUFFIX": 172
+      }
+    }
+  },
+  "categories_order": [
+    "Private",
+    "Advertising",
+    "EncryptedDNS",
+    "AppleCN",
+    "GoogleCN",
+    "Direct",
+    "Speedtest",
+    "AI",
+    "Telegram",
+    "GitHub",
+    "Dev",
+    "YouTube",
+    "Netflix",
+    "Disney",
+    "Spotify",
+    "TikTok",
+    "Streaming",
+    "SocialMedia",
+    "Google",
+    "Apple",
+    "Microsoft",
+    "Games",
+    "Finance",
+    "Proxy",
+    "China"
+  ],
+  "cross_category_conflicts": [
+    {
+      "count": 5,
+      "loser": "Advertising",
+      "samples": [
+        "DOMAIN-SUFFIX,log.miwifi.com",
+        "DOMAIN-SUFFIX,sovisib-vps.tailb50f09.ts.net",
+        "IP-CIDR,0.0.0.0/24,no-resolve",
+        "IP-CIDR,10.72.25.0/24,no-resolve",
+        "IP-CIDR,169.254.169.254/32,no-resolve"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 69,
+      "loser": "EncryptedDNS",
+      "samples": [
+        "IP-CIDR,17.132.82.11/32,no-resolve",
+        "IP-CIDR,17.132.82.12/30,no-resolve",
+        "IP-CIDR,17.132.82.17/32,no-resolve",
+        "IP-CIDR,17.132.82.18/32,no-resolve",
+        "IP-CIDR,17.132.83.11/32,no-resolve"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 4,
+      "loser": "AppleCN",
+      "samples": [
+        "IP-CIDR,17.188.140.0/22,no-resolve",
+        "IP-CIDR,17.188.168.0/22,no-resolve",
+        "IP-CIDR,17.188.176.0/22,no-resolve",
+        "IP-CIDR,17.57.144.0/22,no-resolve"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 56,
+      "loser": "Direct",
+      "samples": [
+        "DOMAIN,console.gl-inet.com",
+        "DOMAIN,instant.arubanetworks.com",
+        "DOMAIN,local.adguard.org",
+        "DOMAIN,mobile.hotspot",
+        "DOMAIN,ntp.aliyun.com"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 1,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN-SUFFIX,plex.direct"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 1,
+      "loser": "Apple",
+      "samples": [
+        "IP-CIDR,17.0.0.0/8,no-resolve"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 2,
+      "loser": "Microsoft",
+      "samples": [
+        "DOMAIN-SUFFIX,msftconnecttest.com",
+        "DOMAIN-SUFFIX,msftncsi.com"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 4,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-SUFFIX,msftconnecttest.com",
+        "DOMAIN-SUFFIX,msftncsi.com",
+        "DOMAIN-SUFFIX,pool.ntp.org",
+        "DOMAIN-SUFFIX,ts.net"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 6,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,cn.pool.ntp.org",
+        "DOMAIN-SUFFIX,hiwifi.com",
+        "DOMAIN-SUFFIX,leike.cc",
+        "DOMAIN-SUFFIX,miwifi.com",
+        "DOMAIN-SUFFIX,peiluyou.com"
+      ],
+      "winner": "Private"
+    },
+    {
+      "count": 13,
+      "loser": "EncryptedDNS",
+      "samples": [
+        "DOMAIN-SUFFIX,color.mine.bz",
+        "DOMAIN-SUFFIX,doh.asecdns.com",
+        "DOMAIN-SUFFIX,dotserver.douyucdn.cn",
+        "DOMAIN-SUFFIX,httpdns.bilivideo.com",
+        "DOMAIN-SUFFIX,httpdns.browser.miui.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 1,
+      "loser": "AppleCN",
+      "samples": [
+        "DOMAIN-SUFFIX,iadsdk.apple.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 38,
+      "loser": "GoogleCN",
+      "samples": [
+        "DOMAIN,2mdn-cn.net",
+        "DOMAIN,2mdn.net",
+        "DOMAIN,admob-cn.com",
+        "DOMAIN,adservice.google.com",
+        "DOMAIN,app-analytics-services.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 218,
+      "loser": "Direct",
+      "samples": [
+        "DOMAIN,adkit.9pub.io",
+        "DOMAIN,affportal.bhphoto.com",
+        "DOMAIN,aimg.fc2.com",
+        "DOMAIN,ak.sail-horizon.com",
+        "DOMAIN,api.crashguard.me"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 4,
+      "loser": "Speedtest",
+      "samples": [
+        "DOMAIN,ookla-mi.tech.tiscali.it",
+        "DOMAIN,ookla-rm.tech.tiscali.it",
+        "DOMAIN-SUFFIX,dynamic-dns.net",
+        "DOMAIN-SUFFIX,webair.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 3,
+      "loser": "AI",
+      "samples": [
+        "DOMAIN-SUFFIX,app-analytics-services.com",
+        "DOMAIN-SUFFIX,segment.io",
+        "DOMAIN-SUFFIX,sider.ai"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 6,
+      "loser": "Dev",
+      "samples": [
+        "DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net",
+        "DOMAIN,appleworldwidedeveloper.sc.omtrdc.net",
+        "DOMAIN-SUFFIX,getsentry.com",
+        "DOMAIN-SUFFIX,sentry-cdn.com",
+        "DOMAIN-SUFFIX,sentry.dev"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 5,
+      "loser": "Disney",
+      "samples": [
+        "DOMAIN,disneyplus.com.ssl.sc.omtrdc.net",
+        "DOMAIN,espn.hb.omtrdc.net",
+        "DOMAIN,espndotcom.tt.omtrdc.net",
+        "DOMAIN-SUFFIX,disney-portal.my.onetrust.com",
+        "DOMAIN-SUFFIX,disneyplus.bn5x.net"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 2,
+      "loser": "Spotify",
+      "samples": [
+        "DOMAIN,audio-ak-spotify-com.akamaized.net",
+        "DOMAIN,cdn-spotify-experiments.conductrics.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 4,
+      "loser": "TikTok",
+      "samples": [
+        "DOMAIN,roovza-launches.appsflyersdk.com",
+        "DOMAIN,roovza.inapps.appsflyersdk.com",
+        "DOMAIN,roovza.launches.appsflyersdk.com",
+        "DOMAIN,roovza.skadsdk.appsflyersdk.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 22,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN,audio-ak-spotify-com.akamaized.net",
+        "DOMAIN,cdn-spotify-experiments.conductrics.com",
+        "DOMAIN,ddacn6pr5v0tl.cloudfront.net",
+        "DOMAIN,disneyplus.com.ssl.sc.omtrdc.net",
+        "DOMAIN,ea.tt.omtrdc.net"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 15,
+      "loser": "SocialMedia",
+      "samples": [
+        "DOMAIN,linkedin.sc.omtrdc.net",
+        "DOMAIN-SUFFIX,ads-twitter.com",
+        "DOMAIN-SUFFIX,adsgram.ai",
+        "DOMAIN-SUFFIX,bizographics.com",
+        "DOMAIN-SUFFIX,click-url.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 51,
+      "loser": "Google",
+      "samples": [
+        "DOMAIN,apps5.oingo.com",
+        "DOMAIN,clickserve.cc-dt.com",
+        "DOMAIN,gtm.oasisfeng.com",
+        "DOMAIN,www.destinationurl.com",
+        "DOMAIN-SUFFIX,0emm.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 4,
+      "loser": "Apple",
+      "samples": [
+        "DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net",
+        "DOMAIN,appleworldwidedeveloper.sc.omtrdc.net",
+        "DOMAIN,beatselectronicsllc.tt.omtrdc.net",
+        "DOMAIN-SUFFIX,qwapi.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 7,
+      "loser": "Microsoft",
+      "samples": [
+        "DOMAIN-SUFFIX,bingads.com",
+        "DOMAIN-SUFFIX,clarity.ms",
+        "DOMAIN-SUFFIX,footprintdns.com",
+        "DOMAIN-SUFFIX,microsoftads.com",
+        "DOMAIN-SUFFIX,msads.net"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 6,
+      "loser": "Games",
+      "samples": [
+        "DOMAIN,ea.tt.omtrdc.net",
+        "DOMAIN-SUFFIX,kurogames-ads.com",
+        "DOMAIN-SUFFIX,supercell.net",
+        "DOMAIN-SUFFIX,testplus.cn",
+        "DOMAIN-SUFFIX,zynga.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 28,
+      "loser": "Finance",
+      "samples": [
+        "DOMAIN,zftksc.cdn-settings.appsflyersdk.com",
+        "DOMAIN,zftksc.launches.appsflyersdk.com",
+        "DOMAIN-SUFFIX,binance.us",
+        "DOMAIN-SUFFIX,bitcoin.org",
+        "DOMAIN-SUFFIX,bitcoincore.org"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 281,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN,cdn-spotify-experiments.conductrics.com",
+        "DOMAIN,cdn.js7k.com",
+        "DOMAIN,roovza-launches.appsflyersdk.com",
+        "DOMAIN,roovza.inapps.appsflyersdk.com",
+        "DOMAIN,roovza.launches.appsflyersdk.com"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 517,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,003store.com",
+        "DOMAIN-SUFFIX,1391.com",
+        "DOMAIN-SUFFIX,165tchuang.com",
+        "DOMAIN-SUFFIX,17gouwuba.com",
+        "DOMAIN-SUFFIX,1l1.cc"
+      ],
+      "winner": "Advertising"
+    },
+    {
+      "count": 3,
+      "loser": "Direct",
+      "samples": [
+        "DOMAIN,favicons.nextdns.io",
+        "DOMAIN,repo.nextdns.io",
+        "DOMAIN-SUFFIX,hshh.org"
+      ],
+      "winner": "EncryptedDNS"
+    },
+    {
+      "count": 7,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-SUFFIX,adguard-dns.com",
+        "DOMAIN-SUFFIX,cloudflare-dns.com",
+        "DOMAIN-SUFFIX,cloudflare-gateway.com",
+        "DOMAIN-SUFFIX,cloudflareresolve.com",
+        "DOMAIN-SUFFIX,nextdns.io"
+      ],
+      "winner": "EncryptedDNS"
+    },
+    {
+      "count": 7,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,233py.com",
+        "DOMAIN-SUFFIX,alidns.com",
+        "DOMAIN-SUFFIX,dingdangnao.com",
+        "DOMAIN-SUFFIX,dns.pub",
+        "DOMAIN-SUFFIX,dnspod.com"
+      ],
+      "winner": "EncryptedDNS"
+    },
+    {
+      "count": 3,
+      "loser": "Direct",
+      "samples": [
+        "DOMAIN,hls-svod.itunes.apple.com",
+        "DOMAIN,static.ess.apple.com",
+        "DOMAIN-SUFFIX,lcdn-locator.apple.com"
+      ],
+      "winner": "AppleCN"
+    },
+    {
+      "count": 1,
+      "loser": "Speedtest",
+      "samples": [
+        "DOMAIN,mensura.cdn-apple.com"
+      ],
+      "winner": "AppleCN"
+    },
+    {
+      "count": 2,
+      "loser": "AI",
+      "samples": [
+        "DOMAIN,gspe1-ssl.ls.apple.com",
+        "DOMAIN-SUFFIX,apps.mzstatic.com"
+      ],
+      "winner": "AppleCN"
+    },
+    {
+      "count": 3,
+      "loser": "Dev",
+      "samples": [
+        "DOMAIN-SUFFIX,apple-cloudkit.com",
+        "DOMAIN-SUFFIX,devimages-cdn.apple.com",
+        "DOMAIN-SUFFIX,devstreaming-cdn.apple.com"
+      ],
+      "winner": "AppleCN"
+    },
+    {
+      "count": 6,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN,iosapps.itunes.g.aaplimg.com",
+        "DOMAIN,itunesconnect.apple.com",
+        "DOMAIN,osxapps.itunes.g.aaplimg.com",
+        "DOMAIN-SUFFIX,itunes-apple.com.akadns.net",
+        "DOMAIN-SUFFIX,itunes.apple.com"
+      ],
+      "winner": "AppleCN"
+    },
+    {
+      "count": 13,
+      "loser": "Apple",
+      "samples": [
+        "DOMAIN,cl2.apple.com.edgekey.net.globalredir.akadns.net",
+        "DOMAIN,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net",
+        "DOMAIN,images.apple.com.edgekey.net.globalredir.akadns.net",
+        "DOMAIN,store.apple.com.edgekey.net.globalredir.akadns.net",
+        "DOMAIN,www.apple.com.edgekey.net.globalredir.akadns.net"
+      ],
+      "winner": "AppleCN"
+    },
+    {
+      "count": 3,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-SUFFIX,apple-cloudkit.com",
+        "DOMAIN-SUFFIX,apple-livephotoskit.com",
+        "DOMAIN-SUFFIX,apzones.com"
+      ],
+      "winner": "AppleCN"
+    },
+    {
+      "count": 11,
+      "loser": "Direct",
+      "samples": [
+        "DOMAIN,c.pki.goog",
+        "DOMAIN,cache.pack.google.com",
+        "DOMAIN,connectivitycheck.gstatic.com",
+        "DOMAIN,dl.google.com",
+        "DOMAIN,dl.l.google.com"
+      ],
+      "winner": "GoogleCN"
+    },
+    {
+      "count": 12,
+      "loser": "Google",
+      "samples": [
+        "DOMAIN,avail.googleflights.net",
+        "DOMAIN,dartsearch-cn.net",
+        "DOMAIN,gongyichuangyi.net",
+        "DOMAIN,googleapis-cn.com",
+        "DOMAIN,googleapps-cn.com"
+      ],
+      "winner": "GoogleCN"
+    },
+    {
+      "count": 7,
+      "loser": "Speedtest",
+      "samples": [
+        "DOMAIN,mirror.nforce.com",
+        "DOMAIN,speed.open.ad.jp",
+        "DOMAIN,speedtest-sg.cbn.id",
+        "DOMAIN,speedtest.mirror.digitalpacific.com.au",
+        "DOMAIN,speedtest.mirror.serversaustralia.com.au"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 2,
+      "loser": "AI",
+      "samples": [
+        "DOMAIN-SUFFIX,cocopilot.org",
+        "DOMAIN-SUFFIX,googleusercontent.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 2,
+      "loser": "Telegram",
+      "samples": [
+        "DOMAIN-SUFFIX,cdn-telegram.org",
+        "DOMAIN-SUFFIX,usercontent.dev"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 31,
+      "loser": "GitHub",
+      "samples": [
+        "DOMAIN,github-cloud.s3.amazonaws.com",
+        "DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com",
+        "DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com",
+        "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com",
+        "DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 97,
+      "loser": "Dev",
+      "samples": [
+        "DOMAIN,amp.akamaized.net",
+        "DOMAIN,az764295.vo.msecnd.net",
+        "DOMAIN,builds.dotnet.microsoft.com",
+        "DOMAIN,d29vzk4ow07wi7.cloudfront.net",
+        "DOMAIN,default.exp-tas.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 3,
+      "loser": "YouTube",
+      "samples": [
+        "DOMAIN,yt3.googleusercontent.com",
+        "DOMAIN-SUFFIX,ggpht.com",
+        "DOMAIN-SUFFIX,ytimg.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 3,
+      "loser": "Disney",
+      "samples": [
+        "DOMAIN-SUFFIX,dilcdn.com",
+        "DOMAIN-SUFFIX,espncdn.com",
+        "DOMAIN-SUFFIX,hsprepack.akamaized.net"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 3,
+      "loser": "Spotify",
+      "samples": [
+        "DOMAIN,audio4-ak-spotify-com.akamaized.net",
+        "DOMAIN,heads-ak-spotify-com.akamaized.net",
+        "DOMAIN,heads4-ak-spotify-com.akamaized.net"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 8,
+      "loser": "TikTok",
+      "samples": [
+        "DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
+        "DOMAIN,p16-tiktokcdn-com.akamaized.net",
+        "DOMAIN-SUFFIX,bytedapm.com",
+        "DOMAIN-SUFFIX,tiktokcdn-eu.com",
+        "DOMAIN-SUFFIX,tiktokcdn-us.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 249,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN,abematv.akamaized.net",
+        "DOMAIN,audio4-ak-spotify-com.akamaized.net",
+        "DOMAIN,avatargarenanow-a.akamaihd.net",
+        "DOMAIN,bcbolt446c5271-a.akamaihd.net",
+        "DOMAIN,blizzcon-a.akamaihd.net"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 15,
+      "loser": "SocialMedia",
+      "samples": [
+        "DOMAIN,fbcdn-a.akamaihd.net",
+        "DOMAIN-SUFFIX,cdn-telegram.org",
+        "DOMAIN-SUFFIX,cdninstagram.com",
+        "DOMAIN-SUFFIX,fbcdn.com",
+        "DOMAIN-SUFFIX,fbcdn.net"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 9,
+      "loser": "Google",
+      "samples": [
+        "DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com",
+        "DOMAIN-SUFFIX,blogblog.com",
+        "DOMAIN-SUFFIX,firebaseapp.com",
+        "DOMAIN-SUFFIX,gcr.io",
+        "DOMAIN-SUFFIX,ggpht.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 3,
+      "loser": "Apple",
+      "samples": [
+        "DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com",
+        "DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com",
+        "DOMAIN,p-events-delivery.akamaized.net"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 36,
+      "loser": "Microsoft",
+      "samples": [
+        "DOMAIN,aurora-customization-usw2.lithium.com",
+        "DOMAIN,github-cloud.s3.amazonaws.com",
+        "DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com",
+        "DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com",
+        "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 119,
+      "loser": "Games",
+      "samples": [
+        "DOMAIN,avatargarenanow-a.akamaihd.net",
+        "DOMAIN,blizzcon-a.akamaihd.net",
+        "DOMAIN,blzddist1-a.akamaihd.net",
+        "DOMAIN,blzddistkr1-a.akamaihd.net",
+        "DOMAIN,blzmedia-a.akamaihd.net"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 18,
+      "loser": "Finance",
+      "samples": [
+        "DOMAIN,bybit-exchange.github.io",
+        "DOMAIN,d3r7nsslvs6aaf.cloudfront.net",
+        "DOMAIN,deribit.cdn.prismic.io",
+        "DOMAIN,ebay-25-assets.s3-us-west-1.amazonaws.com",
+        "DOMAIN,venmo.s3.amazonaws.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 545,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN,aurora-customization-usw2.lithium.com",
+        "DOMAIN,deribit.cdn.prismic.io",
+        "DOMAIN,deutschewelle.h-cdn.com",
+        "DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+        "DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 1271,
+      "loser": "China",
+      "samples": [
+        "DOMAIN,cn.download.nvidia.com",
+        "DOMAIN,i.dell.com",
+        "DOMAIN,time.xtracloud.net",
+        "DOMAIN-SUFFIX,00333118.com",
+        "DOMAIN-SUFFIX,0044696.com"
+      ],
+      "winner": "Direct"
+    },
+    {
+      "count": 1,
+      "loser": "Netflix",
+      "samples": [
+        "DOMAIN-SUFFIX,fast.com"
+      ],
+      "winner": "Speedtest"
+    },
+    {
+      "count": 3,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN,ana.video.friday.tw",
+        "DOMAIN,video.friday.tw",
+        "DOMAIN-SUFFIX,fast.com"
+      ],
+      "winner": "Speedtest"
+    },
+    {
+      "count": 1,
+      "loser": "Apple",
+      "samples": [
+        "DOMAIN-SUFFIX,aaplimg.com"
+      ],
+      "winner": "Speedtest"
+    },
+    {
+      "count": 7,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-SUFFIX,aaplimg.com",
+        "DOMAIN-SUFFIX,fast.com",
+        "DOMAIN-SUFFIX,mynetname.net",
+        "DOMAIN-SUFFIX,opengw.net",
+        "DOMAIN-SUFFIX,speedtest.net"
+      ],
+      "winner": "Speedtest"
+    },
+    {
+      "count": 6,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,aaplimg.com",
+        "DOMAIN-SUFFIX,ahydnet.com",
+        "DOMAIN-SUFFIX,bjcomm.com",
+        "DOMAIN-SUFFIX,chinamobile.com",
+        "DOMAIN-SUFFIX,jnltwy.com"
+      ],
+      "winner": "Speedtest"
+    },
+    {
+      "count": 485,
+      "loser": "Advertising",
+      "samples": [
+        "DOMAIN,analytics.workos.com",
+        "DOMAIN,openai.qualtrics.com",
+        "DOMAIN-SUFFIX,1130867761-doradztwo.storage.googleapis.com",
+        "DOMAIN-SUFFIX,1131998548-doradztwo.storage.googleapis.com",
+        "DOMAIN-SUFFIX,1132038135-doradztwo.storage.googleapis.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 10,
+      "loser": "GoogleCN",
+      "samples": [
+        "DOMAIN,clientservices.googleapis.com",
+        "DOMAIN,crashlyticsreports-pa.googleapis.com",
+        "DOMAIN,fontfiles.googleapis.com",
+        "DOMAIN,fonts.googleapis.com",
+        "DOMAIN,imasdk.googleapis.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 88,
+      "loser": "Direct",
+      "samples": [
+        "DOMAIN,a-cdn.anthropic.com",
+        "DOMAIN,ajax.googleapis.com",
+        "DOMAIN,assets-docs.dify.ai",
+        "DOMAIN,assets-proxy.anthropic.com",
+        "DOMAIN,assets.claudeusercontent.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 4,
+      "loser": "GitHub",
+      "samples": [
+        "DOMAIN,copilotprodattachments.blob.core.windows.net",
+        "DOMAIN,production-copilot-host-westus.webpubsub.azure.com",
+        "DOMAIN-SUFFIX,githubcopilot.com",
+        "DOMAIN-SUFFIX,githubnext.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 23,
+      "loser": "Dev",
+      "samples": [
+        "DOMAIN,copilotprodattachments.blob.core.windows.net",
+        "DOMAIN,crashlyticsreports-pa.googleapis.com",
+        "DOMAIN,firebase.googleapis.com",
+        "DOMAIN,firebaseappcheck.googleapis.com",
+        "DOMAIN,firebaseappdistribution.googleapis.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 3,
+      "loser": "YouTube",
+      "samples": [
+        "DOMAIN-SUFFIX,youtube.googleapis.com",
+        "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com",
+        "DOMAIN-SUFFIX,youtubei.googleapis.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 1,
+      "loser": "Disney",
+      "samples": [
+        "DOMAIN,disney.my.sentry.io"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 4,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN,disney.my.sentry.io",
+        "DOMAIN-SUFFIX,youtube.googleapis.com",
+        "DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com",
+        "DOMAIN-SUFFIX,youtubei.googleapis.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 3,
+      "loser": "SocialMedia",
+      "samples": [
+        "DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com",
+        "DOMAIN-SUFFIX,intercom.io",
+        "DOMAIN-SUFFIX,intercomcdn.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 8,
+      "loser": "Google",
+      "samples": [
+        "DOMAIN-SUFFIX,ai.studio",
+        "DOMAIN-SUFFIX,deepmind.com",
+        "DOMAIN-SUFFIX,g.ai",
+        "DOMAIN-SUFFIX,gemma.ai",
+        "DOMAIN-SUFFIX,googleapis.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 4,
+      "loser": "Microsoft",
+      "samples": [
+        "DOMAIN-SUFFIX,copilot-stg.com",
+        "DOMAIN-SUFFIX,copilot.com",
+        "DOMAIN-SUFFIX,githubcopilot.com",
+        "DOMAIN-SUFFIX,githubnext.com"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 132,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN,browser-intake-datadoghq.com",
+        "DOMAIN,openai.qualtrics.com",
+        "DOMAIN-KEYWORD,openai",
+        "DOMAIN-SUFFIX,agentclientprotocol.com",
+        "DOMAIN-SUFFIX,ant.dev"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 7,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,qoder.com",
+        "DOMAIN-SUFFIX,kimi.ai",
+        "DOMAIN-SUFFIX,lovart.ai",
+        "DOMAIN-SUFFIX,minimax.io",
+        "DOMAIN-SUFFIX,moonshot.ai"
+      ],
+      "winner": "AI"
+    },
+    {
+      "count": 20,
+      "loser": "SocialMedia",
+      "samples": [
+        "DOMAIN-SUFFIX,comments.app",
+        "DOMAIN-SUFFIX,contest.com",
+        "DOMAIN-SUFFIX,fragment.com",
+        "DOMAIN-SUFFIX,graph.org",
+        "DOMAIN-SUFFIX,nicegram.app"
+      ],
+      "winner": "Telegram"
+    },
+    {
+      "count": 30,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,telegram",
+        "DOMAIN-SUFFIX,comments.app",
+        "DOMAIN-SUFFIX,contest.com",
+        "DOMAIN-SUFFIX,fragment.com",
+        "DOMAIN-SUFFIX,graph.org"
+      ],
+      "winner": "Telegram"
+    },
+    {
+      "count": 26,
+      "loser": "Dev",
+      "samples": [
+        "DOMAIN,github-api.arkoselabs.com",
+        "DOMAIN-KEYWORD,github",
+        "DOMAIN-SUFFIX,atom.io",
+        "DOMAIN-SUFFIX,dependabot.com",
+        "DOMAIN-SUFFIX,gh.io"
+      ],
+      "winner": "GitHub"
+    },
+    {
+      "count": 26,
+      "loser": "Microsoft",
+      "samples": [
+        "DOMAIN,github-api.arkoselabs.com",
+        "DOMAIN-KEYWORD,github",
+        "DOMAIN-SUFFIX,atom.io",
+        "DOMAIN-SUFFIX,dependabot.com",
+        "DOMAIN-SUFFIX,gh.io"
+      ],
+      "winner": "GitHub"
+    },
+    {
+      "count": 22,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN,github-api.arkoselabs.com",
+        "DOMAIN-KEYWORD,github",
+        "DOMAIN-SUFFIX,atom.io",
+        "DOMAIN-SUFFIX,dependabot.com",
+        "DOMAIN-SUFFIX,gh.io"
+      ],
+      "winner": "GitHub"
+    },
+    {
+      "count": 28,
+      "loser": "Google",
+      "samples": [
+        "DOMAIN-SUFFIX,android",
+        "DOMAIN-SUFFIX,android.com",
+        "DOMAIN-SUFFIX,androidify.com",
+        "DOMAIN-SUFFIX,crashlytics.com",
+        "DOMAIN-SUFFIX,dart.dev"
+      ],
+      "winner": "Dev"
+    },
+    {
+      "count": 26,
+      "loser": "Apple",
+      "samples": [
+        "DOMAIN-KEYWORD,researchkit",
+        "DOMAIN-SUFFIX,apple-mapkit.com",
+        "DOMAIN-SUFFIX,appleswift.com",
+        "DOMAIN-SUFFIX,calendarserver.org",
+        "DOMAIN-SUFFIX,carekit.org"
+      ],
+      "winner": "Dev"
+    },
+    {
+      "count": 58,
+      "loser": "Microsoft",
+      "samples": [
+        "DOMAIN,rink.hockeyapp.net",
+        "DOMAIN-KEYWORD,microsoftreactor",
+        "DOMAIN-KEYWORD,visualstudio",
+        "DOMAIN-SUFFIX,adaptivecards.io",
+        "DOMAIN-SUFFIX,api-extractor.com"
+      ],
+      "winner": "Dev"
+    },
+    {
+      "count": 507,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN,rink.hockeyapp.net",
+        "DOMAIN-KEYWORD,firebase",
+        "DOMAIN-KEYWORD,jetbrains",
+        "DOMAIN-KEYWORD,microsoftreactor",
+        "DOMAIN-KEYWORD,researchkit"
+      ],
+      "winner": "Dev"
+    },
+    {
+      "count": 4,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,cdn.jetbrains.com",
+        "DOMAIN-SUFFIX,cnpmjs.org",
+        "DOMAIN-SUFFIX,java.com",
+        "DOMAIN-SUFFIX,www.redhat.com"
+      ],
+      "winner": "Dev"
+    },
+    {
+      "count": 174,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN-KEYWORD,youtube",
+        "DOMAIN-KEYWORD,youtubego",
+        "DOMAIN-SUFFIX,ggpht.cn",
+        "DOMAIN-SUFFIX,googlevideo.com",
+        "DOMAIN-SUFFIX,wide-youtube.l.google.com"
+      ],
+      "winner": "YouTube"
+    },
+    {
+      "count": 172,
+      "loser": "Google",
+      "samples": [
+        "DOMAIN-KEYWORD,youtube",
+        "DOMAIN-KEYWORD,youtubego",
+        "DOMAIN-SUFFIX,ggpht.cn",
+        "DOMAIN-SUFFIX,googlevideo.com",
+        "DOMAIN-SUFFIX,withyoutube.com"
+      ],
+      "winner": "YouTube"
+    },
+    {
+      "count": 100,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,youtube",
+        "DOMAIN-KEYWORD,youtubego",
+        "DOMAIN-SUFFIX,ggpht.cn",
+        "DOMAIN-SUFFIX,googlevideo.com",
+        "DOMAIN-SUFFIX,withyoutube.com"
+      ],
+      "winner": "YouTube"
+    },
+    {
+      "count": 35,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN-SUFFIX,netflix.ca",
+        "DOMAIN-SUFFIX,netflix.com",
+        "DOMAIN-SUFFIX,netflix.com.edgesuite.net",
+        "DOMAIN-SUFFIX,netflix.net",
+        "DOMAIN-SUFFIX,netflixdnstest0.com"
+      ],
+      "winner": "Netflix"
+    },
+    {
+      "count": 22,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,netflix",
+        "DOMAIN-SUFFIX,netflix.com",
+        "DOMAIN-SUFFIX,netflix.net",
+        "DOMAIN-SUFFIX,netflixdnstest0.com",
+        "DOMAIN-SUFFIX,netflixdnstest1.com"
+      ],
+      "winner": "Netflix"
+    },
+    {
+      "count": 217,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN-KEYWORD,20thcenturystudios",
+        "DOMAIN-KEYWORD,disney",
+        "DOMAIN-KEYWORD,disneymagicmoments",
+        "DOMAIN-KEYWORD,hulu",
+        "DOMAIN-SUFFIX,112263.com"
+      ],
+      "winner": "Disney"
+    },
+    {
+      "count": 168,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,20thcenturystudios",
+        "DOMAIN-KEYWORD,disney",
+        "DOMAIN-KEYWORD,disneymagicmoments",
+        "DOMAIN-KEYWORD,hulu",
+        "DOMAIN-SUFFIX,112263.com"
+      ],
+      "winner": "Disney"
+    },
+    {
+      "count": 1,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,shanghaidisneyresort.com"
+      ],
+      "winner": "Disney"
+    },
+    {
+      "count": 21,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN,spotify.map.fastly.net",
+        "DOMAIN,spotify.map.fastlylb.net",
+        "DOMAIN-KEYWORD,spotify",
+        "DOMAIN-SUFFIX,byspotify.com",
+        "DOMAIN-SUFFIX,lifeatspotify.com"
+      ],
+      "winner": "Spotify"
+    },
+    {
+      "count": 17,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,spotify",
+        "DOMAIN-SUFFIX,byspotify.com",
+        "DOMAIN-SUFFIX,lifeatspotify.com",
+        "DOMAIN-SUFFIX,pscdn.co",
+        "DOMAIN-SUFFIX,scdn.co"
+      ],
+      "winner": "Spotify"
+    },
+    {
+      "count": 28,
+      "loser": "Streaming",
+      "samples": [
+        "DOMAIN-KEYWORD,tiktokv",
+        "DOMAIN-SUFFIX,muscdn.com",
+        "DOMAIN-SUFFIX,musical.ly",
+        "DOMAIN-SUFFIX,tik-tokapi.com",
+        "DOMAIN-SUFFIX,tiktok-minis.com"
+      ],
+      "winner": "TikTok"
+    },
+    {
+      "count": 18,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,tiktokv",
+        "DOMAIN-SUFFIX,muscdn.com",
+        "DOMAIN-SUFFIX,tik-tokapi.com",
+        "DOMAIN-SUFFIX,tiktok-minis.com",
+        "DOMAIN-SUFFIX,tiktok-row.net"
+      ],
+      "winner": "TikTok"
+    },
+    {
+      "count": 2,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,tik-tokapi.com",
+        "DOMAIN-SUFFIX,tiktokrow-cdn.com"
+      ],
+      "winner": "TikTok"
+    },
+    {
+      "count": 1,
+      "loser": "SocialMedia",
+      "samples": [
+        "DOMAIN-SUFFIX,linetv.tw"
+      ],
+      "winner": "Streaming"
+    },
+    {
+      "count": 62,
+      "loser": "Apple",
+      "samples": [
+        "DOMAIN-SUFFIX,12diasdepresentesdeitunes.com",
+        "DOMAIN-SUFFIX,12diasderegalosdeitunes.cl",
+        "DOMAIN-SUFFIX,12diasderegalosdeitunes.co",
+        "DOMAIN-SUFFIX,12diasderegalosdeitunes.co.cr",
+        "DOMAIN-SUFFIX,12diasderegalosdeitunes.co.ni"
+      ],
+      "winner": "Streaming"
+    },
+    {
+      "count": 40,
+      "loser": "Microsoft",
+      "samples": [
+        "DOMAIN-SUFFIX,beth.games",
+        "DOMAIN-SUFFIX,bethesda.net",
+        "DOMAIN-SUFFIX,bethesdagamestudios.com",
+        "DOMAIN-SUFFIX,bethsoft.com",
+        "DOMAIN-SUFFIX,callersbane.com"
+      ],
+      "winner": "Streaming"
+    },
+    {
+      "count": 779,
+      "loser": "Games",
+      "samples": [
+        "DOMAIN,a.ppy.sh",
+        "DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net",
+        "DOMAIN,assets.ppy.sh",
+        "DOMAIN,blizzard.nefficient.co.kr",
+        "DOMAIN,c.ppy.sh"
+      ],
+      "winner": "Streaming"
+    },
+    {
+      "count": 3,
+      "loser": "Finance",
+      "samples": [
+        "DOMAIN-SUFFIX,dmm-extension.com",
+        "DOMAIN-SUFFIX,dmm.co.jp",
+        "DOMAIN-SUFFIX,dmm.com"
+      ],
+      "winner": "Streaming"
+    },
+    {
+      "count": 1152,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net",
+        "DOMAIN,agb9r0ad.qllfkl.com",
+        "DOMAIN,cbsi.live.ott.irdeto.com",
+        "DOMAIN,cbsplaylistserver.aws.syncbak.com",
+        "DOMAIN,cbsservice.aws.syncbak.com"
+      ],
+      "winner": "Streaming"
+    },
+    {
+      "count": 38,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,age.tv",
+        "DOMAIN-SUFFIX,agedm.app",
+        "DOMAIN-SUFFIX,agefans.com",
+        "DOMAIN-SUFFIX,battle.net",
+        "DOMAIN-SUFFIX,biliintl.com"
+      ],
+      "winner": "Streaming"
+    },
+    {
+      "count": 5,
+      "loser": "Finance",
+      "samples": [
+        "DOMAIN-SUFFIX,vbcdn.com",
+        "DOMAIN-SUFFIX,vbcdn.net",
+        "DOMAIN-SUFFIX,viber.co",
+        "DOMAIN-SUFFIX,viber.com",
+        "DOMAIN-SUFFIX,viber.me"
+      ],
+      "winner": "SocialMedia"
+    },
+    {
+      "count": 659,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN,licdn.cn.cdn20.com",
+        "DOMAIN-KEYWORD,facebook",
+        "DOMAIN-KEYWORD,misskey",
+        "DOMAIN-KEYWORD,odnoklassniki",
+        "DOMAIN-KEYWORD,twitter"
+      ],
+      "winner": "SocialMedia"
+    },
+    {
+      "count": 453,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,blogspot",
+        "DOMAIN-KEYWORD,bumptop",
+        "DOMAIN-KEYWORD,doubleclick",
+        "DOMAIN-KEYWORD,google",
+        "DOMAIN-KEYWORD,womenwill"
+      ],
+      "winner": "Google"
+    },
+    {
+      "count": 3,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,265.com",
+        "DOMAIN-SUFFIX,gvt2-cn.com",
+        "IP-CIDR,103.104.155.0/24,no-resolve"
+      ],
+      "winner": "Google"
+    },
+    {
+      "count": 1092,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,12diasderegalosdeitunes",
+        "DOMAIN-KEYWORD,apple",
+        "DOMAIN-KEYWORD,apple-dns",
+        "DOMAIN-KEYWORD,applecare",
+        "DOMAIN-KEYWORD,applecomputer"
+      ],
+      "winner": "Apple"
+    },
+    {
+      "count": 3,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,beatsbydre.com",
+        "DOMAIN-SUFFIX,me.com",
+        "DOMAIN-SUFFIX,mzstatic.com"
+      ],
+      "winner": "Apple"
+    },
+    {
+      "count": 1,
+      "loser": "Games",
+      "samples": [
+        "DOMAIN-KEYWORD,xbox360"
+      ],
+      "winner": "Microsoft"
+    },
+    {
+      "count": 433,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,azure",
+        "DOMAIN-KEYWORD,azure-dns",
+        "DOMAIN-KEYWORD,bing",
+        "DOMAIN-KEYWORD,hotmail",
+        "DOMAIN-KEYWORD,microsoft"
+      ],
+      "winner": "Microsoft"
+    },
+    {
+      "count": 45,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,21vbc.com",
+        "DOMAIN-SUFFIX,21vbluecloud.com",
+        "DOMAIN-SUFFIX,21vbluecloud.net",
+        "DOMAIN-SUFFIX,aggresmart.com",
+        "DOMAIN-SUFFIX,azchcdna.com"
+      ],
+      "winner": "Microsoft"
+    },
+    {
+      "count": 10,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN-KEYWORD,garena",
+        "DOMAIN-KEYWORD,konami",
+        "DOMAIN-KEYWORD,leagueoflegends",
+        "DOMAIN-KEYWORD,nexon",
+        "DOMAIN-KEYWORD,nintendo"
+      ],
+      "winner": "Games"
+    },
+    {
+      "count": 248,
+      "loser": "China",
+      "samples": [
+        "DOMAIN,end-api.shallow.ink",
+        "DOMAIN,end.shallow.ink",
+        "DOMAIN-KEYWORD,goto-game",
+        "DOMAIN-SUFFIX,123u.com",
+        "DOMAIN-SUFFIX,17173.com"
+      ],
+      "winner": "Games"
+    },
+    {
+      "count": 1279,
+      "loser": "Proxy",
+      "samples": [
+        "DOMAIN,bybit.ada.support",
+        "DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com",
+        "DOMAIN-KEYWORD,binance",
+        "DOMAIN-KEYWORD,binancezh",
+        "DOMAIN-KEYWORD,braintreepayments"
+      ],
+      "winner": "Finance"
+    },
+    {
+      "count": 6,
+      "loser": "China",
+      "samples": [
+        "DOMAIN-SUFFIX,binancezh.kim",
+        "DOMAIN-SUFFIX,binancezh.link",
+        "DOMAIN-SUFFIX,miniso.com",
+        "DOMAIN-SUFFIX,nike.host",
+        "DOMAIN-SUFFIX,oklink.com"
+      ],
+      "winner": "Finance"
+    },
+    {
+      "count": 722,
+      "loser": "China",
+      "samples": [
+        "DOMAIN,config.ubnt.com",
+        "DOMAIN,dl.ubnt.com",
+        "DOMAIN,izattime.qcomgeo2.com",
+        "DOMAIN,xtratime.qcomgeo2.com",
+        "DOMAIN-KEYWORD,alibabacloud"
+      ],
+      "winner": "Proxy"
+    }
+  ],
+  "fakeip": {
+    "loon_count": 975,
+    "mihomo_count": 748,
+    "quantumultx_count": 975,
+    "seed_count": 748,
+    "skipped_bare_wildcard_in_loon_qx": 1
+  },
+  "schema_version": 1,
+  "seeds": {
+    "ai_count": 312,
+    "ai_sha256": "1a21645c930791be579088adf3b13987e9f6b9686fa87583d32a426cfb0c7c39",
+    "fakeip_count": 748,
+    "fakeip_sha256": "c70ac1a95802e45fa9b3ab805c566b79f074d1be2ff160a66703ea0c9dd9c863"
+  },
+  "totals": {
+    "categories": 25,
+    "cross_category_resolved": 13411,
+    "loon": 705612,
+    "merged_rules": 705613,
+    "mihomo_classical": 705600,
+    "mihomo_domain": 687925,
+    "mihomo_ip": 16786,
+    "quantumultx": 705522
+  }
+}
