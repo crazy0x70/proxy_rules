@@ -36,7 +36,7 @@ if [ -n "${EXTRA_HEADER}" ]; then
   GIT_AUTH_ARGS=(-c "http.https://github.com/.extraheader=${EXTRA_HEADER}")
 fi
 
-if git "${GIT_AUTH_ARGS[@]}" clone --depth 1 --branch "${PUBLISH_BRANCH}" "${PUBLISH_REMOTE}" "${STAGE_DIR}" 2>/dev/null; then
+if git ${GIT_AUTH_ARGS[@]+"${GIT_AUTH_ARGS[@]}"} clone --depth 1 --branch "${PUBLISH_BRANCH}" "${PUBLISH_REMOTE}" "${STAGE_DIR}" 2>/dev/null; then
   REMOTE_HAS_BRANCH=true
 else
   mkdir -p "${STAGE_DIR}"
@@ -62,6 +62,6 @@ git -C "${STAGE_DIR}" config user.email "${GIT_AUTHOR_EMAIL:-41898282+github-act
 git -C "${STAGE_DIR}" checkout --orphan "__publish_release__" >/dev/null 2>&1
 git -C "${STAGE_DIR}" add -A
 git -C "${STAGE_DIR}" commit -q -m "chore(rules): update multi-client rulesets"
-git -C "${STAGE_DIR}" "${GIT_AUTH_ARGS[@]}" push --force origin "HEAD:refs/heads/${PUBLISH_BRANCH}"
+git -C "${STAGE_DIR}" ${GIT_AUTH_ARGS[@]+"${GIT_AUTH_ARGS[@]}"} push --force origin "HEAD:refs/heads/${PUBLISH_BRANCH}"
 
 echo "Published clean README.md and dist/ to branch '${PUBLISH_BRANCH}'."
