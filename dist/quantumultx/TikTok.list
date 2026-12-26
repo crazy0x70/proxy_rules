@@ -1,0 +1,32 @@
+# Category: TikTok
+# Client: QuantumultX
+# Behavior: filter
+# Count: 28
+HOST-KEYWORD,tiktokv,TikTok
+HOST-SUFFIX,muscdn.com,TikTok
+HOST-SUFFIX,musical.ly,TikTok
+HOST-SUFFIX,tik-tokapi.com,TikTok
+HOST-SUFFIX,tiktok-minis.com,TikTok
+HOST-SUFFIX,tiktok-row.net,TikTok
+HOST-SUFFIX,tiktok.com,TikTok
+HOST-SUFFIX,tiktokcdn-us.com.edgesuite.net,TikTok
+HOST-SUFFIX,tiktokcdn.com.edgesuite.net,TikTok
+HOST-SUFFIX,tiktokd.net,TikTok
+HOST-SUFFIX,tiktokd.org,TikTok
+HOST-SUFFIX,tiktokeu-cdn.com,TikTok
+HOST-SUFFIX,tiktokglobalshopv.com,TikTok
+HOST-SUFFIX,tiktokminis.us,TikTok
+HOST-SUFFIX,tiktokrow-cdn.com,TikTok
+HOST-SUFFIX,tiktokshop.com,TikTok
+HOST-SUFFIX,tiktokstaticb.com,TikTok
+HOST-SUFFIX,tiktokv.com,TikTok
+HOST-SUFFIX,tiktokv.com.edgekey.net,TikTok
+HOST-SUFFIX,tiktokv.com.edgesuite.net,TikTok
+HOST-SUFFIX,tiktokv.eu,TikTok
+HOST-SUFFIX,tiktokv.us,TikTok
+HOST-SUFFIX,tiktokvapp.com,TikTok
+HOST-SUFFIX,tiktokw.eu,TikTok
+HOST-SUFFIX,tiktokw.us,TikTok
+HOST-SUFFIX,ttcdn-us.com,TikTok
+HOST-SUFFIX,ttlivecdn.com,TikTok
+HOST-SUFFIX,ttoverseaus.net,TikTok

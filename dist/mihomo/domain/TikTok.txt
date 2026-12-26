@@ -1,0 +1,31 @@
+# Category: TikTok
+# Client: Mihomo
+# Behavior: domain
+# Count: 27
++.muscdn.com
++.musical.ly
++.tik-tokapi.com
++.tiktok-minis.com
++.tiktok-row.net
++.tiktok.com
++.tiktokcdn-us.com.edgesuite.net
++.tiktokcdn.com.edgesuite.net
++.tiktokd.net
++.tiktokd.org
++.tiktokeu-cdn.com
++.tiktokglobalshopv.com
++.tiktokminis.us
++.tiktokrow-cdn.com
++.tiktokshop.com
++.tiktokstaticb.com
++.tiktokv.com
++.tiktokv.com.edgekey.net
++.tiktokv.com.edgesuite.net
++.tiktokv.eu
++.tiktokv.us
++.tiktokvapp.com
++.tiktokw.eu
++.tiktokw.us
++.ttcdn-us.com
++.ttlivecdn.com
++.ttoverseaus.net

@@ -1,0 +1,40 @@
+# Category: Telegram
+# Client: Mihomo
+# Behavior: domain
+# Count: 36
+api.imem.app
++.ayugram.one
++.comments.app
++.contest.com
++.forkgram.org
++.fragment.com
++.graph.org
++.ime.io
++.imemessenger.app
++.legra.ph
++.mbrx.app
++.nekogram.app
++.nicegram.app
++.nicegram.io
++.nicegram.org
++.plusmessenger.org
++.quiz.directory
++.stel.com
++.swiftgram.app
++.t.me
++.tdesktop.com
++.telega.one
++.telegra.ph
++.telegram-cdn.org
++.telegram.dog
++.telegram.me
++.telegram.org
++.telegram.space
++.telegramdownload.com
++.telesco.pe
++.tg.dev
++.ton.org
++.toncenter.com
++.tx.me
++.unigram.app
++.webk.app

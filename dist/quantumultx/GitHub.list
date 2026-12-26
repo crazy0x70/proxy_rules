@@ -1,0 +1,30 @@
+# Category: GitHub
+# Client: QuantumultX
+# Behavior: filter
+# Count: 26
+HOST,github-api.arkoselabs.com,GitHub
+HOST-KEYWORD,github,GitHub
+HOST-SUFFIX,atom.io,GitHub
+HOST-SUFFIX,dependabot.com,GitHub
+HOST-SUFFIX,gh.io,GitHub
+HOST-SUFFIX,ghe.com,GitHub
+HOST-SUFFIX,git.io,GitHub
+HOST-SUFFIX,github.ai,GitHub
+HOST-SUFFIX,github.blog,GitHub
+HOST-SUFFIX,github.career,GitHub
+HOST-SUFFIX,github.com,GitHub
+HOST-SUFFIX,github.community,GitHub
+HOST-SUFFIX,github.dev,GitHub
+HOST-SUFFIX,githubapp.com,GitHub
+HOST-SUFFIX,githubhackathon.com,GitHub
+HOST-SUFFIX,githubpreview.dev,GitHub
+HOST-SUFFIX,githubsupport.com,GitHub
+HOST-SUFFIX,githubuniverse.com,GitHub
+HOST-SUFFIX,myoctocat.com,GitHub
+HOST-SUFFIX,npm.community,GitHub
+HOST-SUFFIX,npmjs.com,GitHub
+HOST-SUFFIX,npmjs.org,GitHub
+HOST-SUFFIX,octocaptcha.com,GitHub
+HOST-SUFFIX,opensource.guide,GitHub
+HOST-SUFFIX,repo.new,GitHub
+HOST-SUFFIX,thegithubshop.com,GitHub
