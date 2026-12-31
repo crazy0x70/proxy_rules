@@ -5,17 +5,17 @@
         "cidr_collapsed_delta": 0,
         "domain_subsumed": 53,
         "exact_removed": 829,
-        "final_count": 1255,
-        "raw_count": 2137
+        "final_count": 1256,
+        "raw_count": 2138
       },
-      "merged_count": 1249,
+      "merged_count": 1250,
       "priority": 8,
       "rendered": {
-        "loon": 1248,
-        "mihomo_classical": 1236,
-        "mihomo_domain": 322,
+        "loon": 1249,
+        "mihomo_classical": 1237,
+        "mihomo_domain": 323,
         "mihomo_ip": 861,
-        "quantumultx": 1218,
+        "quantumultx": 1219,
         "skipped": {
           "loon": {
             "DOMAIN-REGEX": 1
@@ -33,7 +33,7 @@
         "DOMAIN": 57,
         "DOMAIN-KEYWORD": 19,
         "DOMAIN-REGEX": 1,
-        "DOMAIN-SUFFIX": 265,
+        "DOMAIN-SUFFIX": 266,
         "IP-ASN": 3,
         "IP-CIDR": 859,
         "IP-CIDR6": 2,
@@ -44,25 +44,25 @@
     "Advertising": {
       "intra_dedup": {
         "cidr_collapsed_delta": 0,
-        "domain_subsumed": 1239,
-        "exact_removed": 108756,
-        "final_count": 539261,
-        "raw_count": 649256
+        "domain_subsumed": 1245,
+        "exact_removed": 108828,
+        "final_count": 541788,
+        "raw_count": 651861
       },
-      "merged_count": 538765,
+      "merged_count": 541292,
       "priority": 2,
       "rendered": {
-        "loon": 538765,
-        "mihomo_classical": 538765,
-        "mihomo_domain": 537765,
+        "loon": 541292,
+        "mihomo_classical": 541292,
+        "mihomo_domain": 540292,
         "mihomo_ip": 813,
-        "quantumultx": 538765,
+        "quantumultx": 541292,
         "skipped": {}
       },
       "rule_types": {
         "DOMAIN": 1048,
         "DOMAIN-KEYWORD": 157,
-        "DOMAIN-SUFFIX": 536717,
+        "DOMAIN-SUFFIX": 539244,
         "DOMAIN-WILDCARD": 15,
         "IP-ASN": 15,
         "IP-CIDR": 807,
@@ -123,28 +123,28 @@
     },
     "China": {
       "intra_dedup": {
-        "cidr_collapsed_delta": 407,
-        "domain_subsumed": 774,
-        "exact_removed": 115752,
-        "final_count": 118194,
-        "raw_count": 235127
+        "cidr_collapsed_delta": 408,
+        "domain_subsumed": 775,
+        "exact_removed": 115758,
+        "final_count": 118209,
+        "raw_count": 235150
       },
-      "merged_count": 115304,
+      "merged_count": 115316,
       "priority": 25,
       "rendered": {
-        "loon": 115304,
-        "mihomo_classical": 115304,
-        "mihomo_domain": 109783,
-        "mihomo_ip": 5388,
-        "quantumultx": 115304,
+        "loon": 115316,
+        "mihomo_classical": 115316,
+        "mihomo_domain": 109780,
+        "mihomo_ip": 5403,
+        "quantumultx": 115316,
         "skipped": {}
       },
       "rule_types": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 133,
-        "DOMAIN-SUFFIX": 109782,
+        "DOMAIN-SUFFIX": 109779,
         "IP-CIDR": 4097,
-        "IP-CIDR6": 1291
+        "IP-CIDR6": 1306
       }
     },
     "Dev": {
@@ -152,23 +152,23 @@
         "cidr_collapsed_delta": 0,
         "domain_subsumed": 30,
         "exact_removed": 589,
-        "final_count": 698,
-        "raw_count": 1317
+        "final_count": 699,
+        "raw_count": 1318
       },
-      "merged_count": 627,
+      "merged_count": 628,
       "priority": 11,
       "rendered": {
-        "loon": 627,
-        "mihomo_classical": 627,
-        "mihomo_domain": 618,
+        "loon": 628,
+        "mihomo_classical": 628,
+        "mihomo_domain": 619,
         "mihomo_ip": 0,
-        "quantumultx": 627,
+        "quantumultx": 628,
         "skipped": {}
       },
       "rule_types": {
         "DOMAIN": 25,
         "DOMAIN-KEYWORD": 9,
-        "DOMAIN-SUFFIX": 593
+        "DOMAIN-SUFFIX": 594
       }
     },
     "Direct": {
@@ -176,17 +176,17 @@
         "cidr_collapsed_delta": 0,
         "domain_subsumed": 520,
         "exact_removed": 700,
-        "final_count": 3429,
-        "raw_count": 4649
+        "final_count": 3441,
+        "raw_count": 4661
       },
-      "merged_count": 3246,
+      "merged_count": 3242,
       "priority": 6,
       "rendered": {
-        "loon": 3246,
-        "mihomo_classical": 3246,
-        "mihomo_domain": 2945,
+        "loon": 3242,
+        "mihomo_classical": 3242,
+        "mihomo_domain": 2941,
         "mihomo_ip": 239,
-        "quantumultx": 3208,
+        "quantumultx": 3204,
         "skipped": {
           "quantumultx": {
             "DST-PORT": 1,
@@ -196,9 +196,9 @@
         }
       },
       "rule_types": {
-        "DOMAIN": 1050,
+        "DOMAIN": 1036,
         "DOMAIN-KEYWORD": 23,
-        "DOMAIN-SUFFIX": 1895,
+        "DOMAIN-SUFFIX": 1905,
         "DOMAIN-WILDCARD": 1,
         "DST-PORT": 1,
         "IP-CIDR": 145,
@@ -232,26 +232,26 @@
     },
     "EncryptedDNS": {
       "intra_dedup": {
-        "cidr_collapsed_delta": 87,
+        "cidr_collapsed_delta": 88,
         "domain_subsumed": 0,
         "exact_removed": 0,
-        "final_count": 5843,
-        "raw_count": 5930
+        "final_count": 5836,
+        "raw_count": 5924
       },
-      "merged_count": 5760,
+      "merged_count": 5752,
       "priority": 3,
       "rendered": {
-        "loon": 5760,
-        "mihomo_classical": 5760,
-        "mihomo_domain": 3554,
-        "mihomo_ip": 2206,
-        "quantumultx": 5760,
+        "loon": 5752,
+        "mihomo_classical": 5752,
+        "mihomo_domain": 3549,
+        "mihomo_ip": 2203,
+        "quantumultx": 5752,
         "skipped": {}
       },
       "rule_types": {
         "DOMAIN": 14,
-        "DOMAIN-SUFFIX": 3540,
-        "IP-CIDR": 1967,
+        "DOMAIN-SUFFIX": 3535,
+        "IP-CIDR": 1964,
         "IP-CIDR6": 239
       }
     },
@@ -284,23 +284,23 @@
         "cidr_collapsed_delta": 0,
         "domain_subsumed": 6,
         "exact_removed": 1067,
-        "final_count": 1224,
-        "raw_count": 2297
+        "final_count": 1225,
+        "raw_count": 2298
       },
-      "merged_count": 314,
+      "merged_count": 313,
       "priority": 22,
       "rendered": {
-        "loon": 314,
-        "mihomo_classical": 314,
-        "mihomo_domain": 302,
+        "loon": 313,
+        "mihomo_classical": 313,
+        "mihomo_domain": 301,
         "mihomo_ip": 0,
-        "quantumultx": 314,
+        "quantumultx": 313,
         "skipped": {}
       },
       "rule_types": {
         "DOMAIN": 2,
         "DOMAIN-KEYWORD": 12,
-        "DOMAIN-SUFFIX": 300
+        "DOMAIN-SUFFIX": 299
       }
     },
     "GitHub": {
@@ -329,28 +329,28 @@
     },
     "Google": {
       "intra_dedup": {
-        "cidr_collapsed_delta": 0,
+        "cidr_collapsed_delta": 135,
         "domain_subsumed": 117,
-        "exact_removed": 7101,
-        "final_count": 7572,
-        "raw_count": 14790
+        "exact_removed": 7047,
+        "final_count": 7528,
+        "raw_count": 14827
       },
-      "merged_count": 7281,
+      "merged_count": 7236,
       "priority": 19,
       "rendered": {
-        "loon": 7281,
-        "mihomo_classical": 7281,
-        "mihomo_domain": 580,
-        "mihomo_ip": 6696,
-        "quantumultx": 7281,
+        "loon": 7236,
+        "mihomo_classical": 7236,
+        "mihomo_domain": 581,
+        "mihomo_ip": 6650,
+        "quantumultx": 7236,
         "skipped": {}
       },
       "rule_types": {
         "DOMAIN": 3,
         "DOMAIN-KEYWORD": 5,
-        "DOMAIN-SUFFIX": 577,
-        "IP-CIDR": 3047,
-        "IP-CIDR6": 3649
+        "DOMAIN-SUFFIX": 578,
+        "IP-CIDR": 3035,
+        "IP-CIDR6": 3615
       }
     },
     "GoogleCN": {
@@ -452,45 +452,45 @@
     "Proxy": {
       "intra_dedup": {
         "cidr_collapsed_delta": 3,
-        "domain_subsumed": 9194,
-        "exact_removed": 37361,
-        "final_count": 26909,
-        "raw_count": 73467
+        "domain_subsumed": 9196,
+        "exact_removed": 37357,
+        "final_count": 26922,
+        "raw_count": 73478
       },
-      "merged_count": 20018,
+      "merged_count": 20027,
       "priority": 24,
       "rendered": {
-        "loon": 20018,
-        "mihomo_classical": 20018,
-        "mihomo_domain": 18802,
-        "mihomo_ip": 916,
-        "quantumultx": 20018,
+        "loon": 20027,
+        "mihomo_classical": 20027,
+        "mihomo_domain": 18804,
+        "mihomo_ip": 923,
+        "quantumultx": 20027,
         "skipped": {}
       },
       "rule_types": {
-        "DOMAIN": 2357,
+        "DOMAIN": 2358,
         "DOMAIN-KEYWORD": 300,
-        "DOMAIN-SUFFIX": 16445,
-        "IP-CIDR": 837,
-        "IP-CIDR6": 79
+        "DOMAIN-SUFFIX": 16446,
+        "IP-CIDR": 843,
+        "IP-CIDR6": 80
       }
     },
     "SocialMedia": {
       "intra_dedup": {
-        "cidr_collapsed_delta": 0,
+        "cidr_collapsed_delta": 2,
         "domain_subsumed": 20,
-        "exact_removed": 1257,
-        "final_count": 937,
-        "raw_count": 2214
+        "exact_removed": 1255,
+        "final_count": 936,
+        "raw_count": 2213
       },
-      "merged_count": 893,
+      "merged_count": 892,
       "priority": 18,
       "rendered": {
-        "loon": 893,
-        "mihomo_classical": 893,
+        "loon": 892,
+        "mihomo_classical": 892,
         "mihomo_domain": 728,
-        "mihomo_ip": 161,
-        "quantumultx": 893,
+        "mihomo_ip": 160,
+        "quantumultx": 892,
         "skipped": {}
       },
       "rule_types": {
@@ -498,7 +498,7 @@
         "DOMAIN-KEYWORD": 4,
         "DOMAIN-SUFFIX": 725,
         "IP-CIDR": 113,
-        "IP-CIDR6": 48
+        "IP-CIDR6": 47
       }
     },
     "Speedtest": {
@@ -506,21 +506,21 @@
         "cidr_collapsed_delta": 0,
         "domain_subsumed": 320,
         "exact_removed": 31,
-        "final_count": 4194,
-        "raw_count": 4545
+        "final_count": 4195,
+        "raw_count": 4546
       },
-      "merged_count": 4187,
+      "merged_count": 4188,
       "priority": 7,
       "rendered": {
-        "loon": 4187,
-        "mihomo_classical": 4187,
-        "mihomo_domain": 4184,
+        "loon": 4188,
+        "mihomo_classical": 4188,
+        "mihomo_domain": 4185,
         "mihomo_ip": 0,
-        "quantumultx": 4187,
+        "quantumultx": 4188,
         "skipped": {}
       },
       "rule_types": {
-        "DOMAIN": 3194,
+        "DOMAIN": 3195,
         "DOMAIN-KEYWORD": 3,
         "DOMAIN-SUFFIX": 990
       }
@@ -554,17 +554,17 @@
         "cidr_collapsed_delta": 0,
         "domain_subsumed": 118,
         "exact_removed": 684,
-        "final_count": 2540,
-        "raw_count": 3342
+        "final_count": 2541,
+        "raw_count": 3343
       },
-      "merged_count": 1867,
+      "merged_count": 1868,
       "priority": 17,
       "rendered": {
-        "loon": 1867,
-        "mihomo_classical": 1867,
-        "mihomo_domain": 1797,
+        "loon": 1868,
+        "mihomo_classical": 1868,
+        "mihomo_domain": 1798,
         "mihomo_ip": 31,
-        "quantumultx": 1853,
+        "quantumultx": 1854,
         "skipped": {
           "quantumultx": {
             "PROCESS-NAME": 14
@@ -574,7 +574,7 @@
       "rule_types": {
         "DOMAIN": 188,
         "DOMAIN-KEYWORD": 25,
-        "DOMAIN-SUFFIX": 1609,
+        "DOMAIN-SUFFIX": 1610,
         "IP-CIDR": 29,
         "IP-CIDR6": 2,
         "PROCESS-NAME": 14
@@ -767,14 +767,14 @@
       "winner": "Private"
     },
     {
-      "count": 14,
+      "count": 15,
       "loser": "EncryptedDNS",
       "samples": [
         "DOMAIN-SUFFIX,color.mine.bz",
+        "DOMAIN-SUFFIX,dns1.adblox.net",
         "DOMAIN-SUFFIX,doh.asecdns.com",
         "DOMAIN-SUFFIX,dotserver.douyucdn.cn",
-        "DOMAIN-SUFFIX,httpdns.bilivideo.com",
-        "DOMAIN-SUFFIX,httpdns.browser.miui.com"
+        "DOMAIN-SUFFIX,httpdns.bilivideo.com"
       ],
       "winner": "Advertising"
     },
@@ -799,14 +799,14 @@
       "winner": "Advertising"
     },
     {
-      "count": 112,
+      "count": 128,
       "loser": "Direct",
       "samples": [
+        "DOMAIN,0d.kebhana.mx",
         "DOMAIN,bt.poletracker.org",
-        "DOMAIN,h4.trakx.nibba.trade",
-        "DOMAIN,home.yxgz.club",
-        "DOMAIN,isk.richardsw.club",
-        "DOMAIN,open.trackerlist.xyz"
+        "DOMAIN,bt1.xxxxbt.cc",
+        "DOMAIN,chihaya.toss.li",
+        "DOMAIN,glotorrents.pw"
       ],
       "winner": "Advertising"
     },
@@ -887,7 +887,7 @@
       "winner": "Advertising"
     },
     {
-      "count": 51,
+      "count": 52,
       "loser": "Google",
       "samples": [
         "DOMAIN,apps5.oingo.com",
@@ -946,7 +946,7 @@
       "winner": "Advertising"
     },
     {
-      "count": 319,
+      "count": 320,
       "loser": "Proxy",
       "samples": [
         "DOMAIN,adkit.9pub.io",
@@ -1195,7 +1195,7 @@
       "winner": "Direct"
     },
     {
-      "count": 103,
+      "count": 104,
       "loser": "Games",
       "samples": [
         "DOMAIN,avatargarenanow-a.akamaihd.net",
@@ -1219,7 +1219,7 @@
       "winner": "Direct"
     },
     {
-      "count": 1250,
+      "count": 1254,
       "loser": "China",
       "samples": [
         "DOMAIN,cn.download.nvidia.com",
@@ -1414,7 +1414,7 @@
       "winner": "AI"
     },
     {
-      "count": 7,
+      "count": 8,
       "loser": "China",
       "samples": [
         "DOMAIN-SUFFIX,qoder.com",
@@ -1530,7 +1530,7 @@
       "winner": "Dev"
     },
     {
-      "count": 560,
+      "count": 561,
       "loser": "Proxy",
       "samples": [
         "DOMAIN,rink.hockeyapp.net",
@@ -1734,7 +1734,7 @@
       "winner": "Streaming"
     },
     {
-      "count": 800,
+      "count": 801,
       "loser": "Games",
       "samples": [
         "DOMAIN,a.ppy.sh",
@@ -1756,7 +1756,7 @@
       "winner": "Streaming"
     },
     {
-      "count": 1176,
+      "count": 1177,
       "loser": "Proxy",
       "samples": [
         "DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net",
@@ -1804,7 +1804,7 @@
       "winner": "SocialMedia"
     },
     {
-      "count": 456,
+      "count": 457,
       "loser": "Proxy",
       "samples": [
         "DOMAIN-KEYWORD,blogspot",
@@ -1892,7 +1892,7 @@
       "winner": "Games"
     },
     {
-      "count": 245,
+      "count": 244,
       "loser": "China",
       "samples": [
         "DOMAIN,end-api.shallow.ink",
@@ -1928,7 +1928,7 @@
       "winner": "Finance"
     },
     {
-      "count": 737,
+      "count": 736,
       "loser": "China",
       "samples": [
         "DOMAIN,config.ubnt.com",
@@ -1956,12 +1956,12 @@
   },
   "totals": {
     "categories": 25,
-    "cross_category_resolved": 12929,
-    "loon": 704280,
-    "merged_rules": 704281,
-    "mihomo_classical": 704268,
-    "mihomo_domain": 685900,
-    "mihomo_ip": 17485,
-    "quantumultx": 704190
+    "cross_category_resolved": 12956,
+    "loon": 706773,
+    "merged_rules": 706774,
+    "mihomo_classical": 706761,
+    "mihomo_domain": 688421,
+    "mihomo_ip": 17457,
+    "quantumultx": 706683
   }
 }
