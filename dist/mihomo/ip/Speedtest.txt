@@ -1,0 +1,4 @@
+# Category: Speedtest
+# Client: Mihomo
+# Behavior: ipcidr
+# Count: 0

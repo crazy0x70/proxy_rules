@@ -1,0 +1,41 @@
+# Category: GitHub
+# Client: QuantumultX
+# Behavior: filter
+# Count: 37
+HOST,github-api.arkoselabs.com,GitHub
+HOST,github-cloud.s3.amazonaws.com,GitHub
+HOST,github-production-release-asset-2e65be.s3.amazonaws.com,GitHub
+HOST,github-production-repository-file-5c1aeb.s3.amazonaws.com,GitHub
+HOST,github-production-repository-image-32fea6.s3.amazonaws.com,GitHub
+HOST,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,GitHub
+HOST,github-production-user-asset-6210df.s3.amazonaws.com,GitHub
+HOST-KEYWORD,github,GitHub
+HOST-SUFFIX,atom.io,GitHub
+HOST-SUFFIX,dependabot.com,GitHub
+HOST-SUFFIX,gh.io,GitHub
+HOST-SUFFIX,ghcr.io,GitHub
+HOST-SUFFIX,ghe.com,GitHub
+HOST-SUFFIX,git.io,GitHub
+HOST-SUFFIX,github.ai,GitHub
+HOST-SUFFIX,github.blog,GitHub
+HOST-SUFFIX,github.career,GitHub
+HOST-SUFFIX,github.com,GitHub
+HOST-SUFFIX,github.community,GitHub
+HOST-SUFFIX,github.dev,GitHub
+HOST-SUFFIX,github.io,GitHub
+HOST-SUFFIX,githubapp.com,GitHub
+HOST-SUFFIX,githubassets.com,GitHub
+HOST-SUFFIX,githubhackathon.com,GitHub
+HOST-SUFFIX,githubpreview.dev,GitHub
+HOST-SUFFIX,githubstatus.com,GitHub
+HOST-SUFFIX,githubsupport.com,GitHub
+HOST-SUFFIX,githubuniverse.com,GitHub
+HOST-SUFFIX,githubusercontent.com,GitHub
+HOST-SUFFIX,myoctocat.com,GitHub
+HOST-SUFFIX,npm.community,GitHub
+HOST-SUFFIX,npmjs.com,GitHub
+HOST-SUFFIX,npmjs.org,GitHub
+HOST-SUFFIX,octocaptcha.com,GitHub
+HOST-SUFFIX,opensource.guide,GitHub
+HOST-SUFFIX,repo.new,GitHub
+HOST-SUFFIX,thegithubshop.com,GitHub
